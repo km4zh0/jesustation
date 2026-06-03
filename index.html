@@ -3,11 +3,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>JesuStation</title>
+    <title>MUSE • Resistencia Galáctica | Club de Fans</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>JesuStation</h1>
-    </h1>
+
+    <div class="grid-background"></div>
+
+    <header class="navbar">
+        <div class="logo">JesuStation<span></span></div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#historia">Orígenes</a>
+            <a href="#discografia">Era Core</a>
+            <a href="#comunidad">Comunidad</a>
+        </nav>
+    </header>
+
+    <section id="inicio" class="hero-section">
+        <div class="hero-glitch" data-text="The WOW! Signal">The WOW! Signal</div>
+        <p class="hero-subtitle">30 años de evolución sonora, distorsión cuántica y rebelión sinfónica.</p>
+        <div class="glow-orb"></div>
+        <div class="scroll-indicator">↓ Desciende al Abismo ↓</div>
+    </section>
+
+    <section id="historia" class="section-container">
+        <h2 class="section-title">El Origen del Caos</h2>
+        <div class="timeline-container">
+            <div class="timeline-item">
+                <div class="timeline-year">1994</div>
+                <div class="timeline-content">
+                    <h3>De "Rocket Baby Dolls" a la Leyenda</h3>
+                    <p>Antes de la dominación global, el trío de Teignmouth se vistió de maquillaje gótico y destruyó sus instrumentos en un concurso escolar de Battle of the Bands. No solo ganaron, sino que esa misma noche nació la esencia indomable de Muse.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-year">Coombeshead</div>
+                <div class="timeline-content">
+                    <h3>Las Primeras Cintas</h3>
+                    <p>Tras cambiar su nombre a Muse, grabaron sus primeras maquetas financiadas gracias a premios locales en Coombeshead College. El sonido crudo, el falsete de Bellamy y las líneas de bajo colosales comenzaban a tomar forma.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="discografia" class="section-container text-center">
+        <h2 class="section-title">Eras Icónicas</h2>
+        <p style="margin-bottom: 40px; color: #8a99ad;">Pasa el cursor sobre las tarjetas para activar la distorsión del espectro.</p>
+        
+        <div class="cards-grid">
+            <div class="album-card">
+                <div class="card-glow" style="background: radial-gradient(circle, rgba(0,198,255,0.3) 0%, transparent 70%);"></div>
+                <h3>Origin of Symmetry</h3>
+                <p class="album-year">2001</p>
+                <p>La consolidación del piano clásico distorsionado, el espacio exterior y líneas de bajo monolíticas como <em>Hysteria</em>.</p>
+            </div>
+            <div class="album-card">
+                <div class="card-glow" style="background: radial-gradient(circle, rgba(255,0,128,0.3) 0%, transparent 70%);"></div>
+                <h3>Absolution</h3>
+                <p class="album-year">2003</p>
+                <p>Apocalipsis, espiritualidad y riffs masivos. El disco que definió una era con <em>Stockholm Syndrome</em>.</p>
+            </div>
+            <div class="album-card">
+                <div class="card-glow" style="background: radial-gradient(circle, rgba(0,255,136,0.3) 0%, transparent 70%);"></div>
+                <h3>Black Holes & Revelations</h3>
+                <p class="album-year">2006</p>
+                <p>La mutación hacia el espacio-ópera, sintetizadores ochenteros y la épica cabalgata galáctica de <em>Knights of Cydonia</em>.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="comunidad" class="section-container text-center" style="position: relative;">
+        <div class="neon-line"></div>
+        <h2 class="section-title">Únete a la Resistencia</h2>
+        <p class="community-text">
+            Este no es solo un sitio web, es una red de transmisiones para los fanáticos que han seguido al trío desde los sótanos de Devon hasta los estadios intergalácticos. ¿Quieres enterarte de eventos locales, compartir material raro o unirte a nuestro grupo de control mental masivo?
+        </p>
+
+        <a href="https://wa.me/8714604772?text=Hola%20quiero%20unirme%20a%20la%20resistencia%20de%20Muse" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+            <svg class="whatsapp-icon" viewBox="0 0 24 24">
+                <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.713-1.457L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.625 1.451 5.436 0 9.86-4.37 9.864-9.799.002-2.63-1.023-5.101-2.885-6.963C16.328 1.981 13.858.953 11.23.953c-5.441 0-9.866 4.372-9.87 9.802-.001 1.942.511 3.84 1.48 5.541l-1.012 3.701 3.818-1.002zM18.006 14.8c-.33-.165-1.952-.964-2.251-1.074-.3-.11-.518-.165-.736.165-.218.33-.844 1.073-1.034 1.293-.19.22-.38.247-.71.082-.33-.165-1.393-.513-2.653-1.638-.98-.874-1.641-1.954-1.833-2.284-.192-.33-.02-.508.145-.672.148-.148.33-.385.495-.578.165-.192.22-.33.33-.55.11-.22.055-.413-.028-.578-.083-.166-.736-1.773-1.008-2.43-.265-.64-.555-.546-.736-.555-.19-.01-.41-.01-.63-.01-.22 0-.577.082-.88.413-.303.33-1.155 1.128-1.155 2.75 0 1.622 1.182 3.19 1.346 3.41.165.22 2.327 3.553 5.637 4.982.787.34 1.4.543 1.88.697.79.25 1.512.215 2.081.13.634-.094 1.952-.798 2.228-1.568.275-.77.275-1.43.193-1.568-.083-.138-.303-.22-.633-.385z"/>
+            </svg>
+            ENVIAR TRANSMISIÓN DE WHATSAPP
+        </a>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 MUSE Fanbase - Proyecto de Resistencia Auditiva. Hecho puramente con HTML & CSS.</p>
+    </footer>
+
 </body>
 </html>
